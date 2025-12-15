@@ -1,4 +1,4 @@
-# pinscrape (personal fork)
+# pinscrape
 
 <p style="text-align: center">
     <img src="image/banner.png" alt="Logo" width="80%">
@@ -6,8 +6,10 @@
 
 [![built with Python3](https://img.shields.io/badge/built%20with-Python3.6+-red.svg)](https://www.python.org/)
 
-This is **my personal fork** of the original [`pinscrape`](https://github.com/iamatulsingh/pinscrape) project by Atul Singh, used for experimenting and learning.  
-The code remains under the MIT license.
+### Project ownership and credits
+- **Original author**: Atul Kumar Singh (creator of the original [`pinscrape`](https://github.com/iamatulsingh/pinscrape) project).
+- **Current maintainer of this fork**: SIKIRU Olusegun Joshua.
+- **License**: MIT (the original MIT license and notices are preserved, as required).
 
 ### What it does
 - **scraper**: Scrapes Pinterest images indirectly via Bing search results.
