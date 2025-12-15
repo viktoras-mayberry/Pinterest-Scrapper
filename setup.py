@@ -10,12 +10,12 @@ with open("requirements.txt", "r") as req:
 setuptools.setup(
     name="pinscrape",
     version=__version__,
-    author="Joshua (personal fork maintainer)",
-    author_email="you@example.com",
+    author="SIKIRU Olusegun Joshua",
+    author_email="sikiruolusegun52@gmail.com",
     description="Pinterest | a simple data scraper for pinterest",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/YOUR_GITHUB_USERNAME/pinscrape",
+    url="https://github.com/viktoras-mayberry/pinscrape",
     packages=setuptools.find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",

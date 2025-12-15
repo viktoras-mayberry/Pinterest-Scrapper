@@ -1,9 +1,5 @@
 # pinscrape
 
-<p style="text-align: center">
-    <img src="image/banner.png" alt="Logo" width="80%">
-</p>
-
 [![built with Python3](https://img.shields.io/badge/built%20with-Python3.6+-red.svg)](https://www.python.org/)
 
 ### Project ownership and credits
